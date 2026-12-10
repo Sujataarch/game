@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a3c">
+  <meta name="description" content="Play the S Pattern memory game. Remember the dot sequence and connect it in the right order.">
+  <title>Play — S Pattern Game</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="game-page">
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="S Pattern Game home"><span class="brand-mark">S</span><span>S Pattern <span class="brand-light">Game</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+      <a class="nav-play active" href="INDEX.htm" aria-current="page">Play now <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="game-main page-wrap">
+    <div class="game-heading"><a class="back-link" href="index.html">← Back home</a><p class="eyebrow">FOCUS. REMEMBER. CONNECT.</p><h1>Your turn to trace the <span>pattern.</span></h1><p class="muted">Watch the sequence, then tap the dots in the same order.</p></div>
+    <section class="game-card" aria-label="S Pattern game">
+      <div class="game-topline"><div><span class="round-pill" id="round">ROUND 1 · EASY</span><p class="game-instruction" id="pattern" aria-live="polite">Enter your name, then press Start to play.</p></div><div class="attempt-badge" id="attempt">5 <small>TRIES</small></div></div>
+      <label class="player-label" for="playerName">Player name</label>
+      <input id="playerName" class="player-input" type="text" maxlength="24" autocomplete="name" placeholder="What should we call you?">
+      <div id="result" class="game-result" aria-live="assertive" aria-atomic="true"></div>
+      <div id="box" class="dot-grid" role="group" aria-label="Pattern dots"></div>
+      <div class="game-controls"><button id="startButton" class="button button-primary" type="button">Start game <span aria-hidden="true">→</span></button><button id="submitButton" class="button button-outline" type="button" disabled>Submit pattern</button><button id="resetButton" class="button button-quiet" type="button" disabled>Clear</button></div>
+      <p class="game-help" id="gameHelp">Choose a name to get started. Your last five results appear on the home page.</p>
+    </section>
+  </main>
+  <footer class="site-footer page-wrap"><a class="footer-brand" href="index.html">S Pattern Game</a><span>Made for curious minds.</span><div><a href="about.html">About</a><a href="contact.html">Contact</a></div></footer>
+  <script src="game.js"></script>
+</body>
+</html>
